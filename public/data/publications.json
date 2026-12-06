@@ -1,5 +1,156 @@
 {
-  "updated_at": "2026-11-29T09:51:38.317Z",
-  "total_count": 0,
-  "items": []
+  "updated_at": "2026-12-06T09:54:28.089Z",
+  "total_count": 7,
+  "items": [
+    {
+      "id": "https://openalex.org/W7170936505",
+      "title": "Nested Tail Companions for Keller Maps",
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.21533457",
+      "url": "https://doi.org/10.5281/zenodo.21533457",
+      "isOpenAccess": true,
+      "openAccessUrl": "https://zenodo.org/records/21533458/files/main.pdf",
+      "type": "preprint",
+      "category": "preprint",
+      "authors": [
+        "Mohammad Traboulsi"
+      ],
+      "citedByCount": 0,
+      "abstract": "Exact constructions and reproducible certificates for compressed companions of Keller maps, with explicit applications to Zhao’s Vanishing Conjecture.",
+      "abstractTeaser": "Exact constructions and reproducible certificates for compressed companions of Keller maps, with explicit applications to Zhao’s Vanishing..."
+    },
+    {
+      "id": "https://openalex.org/W7159682741",
+      "title": "Uncertainty analysis of shoreline and shoreface evolution under sea-level rise at a wave dominated sandy coast with seawall protection",
+      "year": 2026,
+      "venue": "SSRN Electronic Journal",
+      "doi": "10.2139/ssrn.6670518",
+      "url": "https://doi.org/10.2139/ssrn.6670518",
+      "isOpenAccess": true,
+      "openAccessUrl": "https://doi.org/10.2139/ssrn.6670518",
+      "type": "preprint",
+      "category": "preprint",
+      "authors": [
+        "Mohammad Traboulsi",
+        "Déborah Idier",
+        "Bruno Castelle",
+        "Jérémy Rohmer",
+        "Rémi Thiéblemont",
+        "Alexandre Nicolae Lerma",
+        "Maurizio D’Anna"
+      ],
+      "citedByCount": 0,
+      "abstract": null,
+      "abstractTeaser": null
+    },
+    {
+      "id": "https://openalex.org/W4412602958",
+      "title": "A coupling approach for long-term 3D morphological evolution of sandy coasts under sea-level rise",
+      "year": 2025,
+      "venue": "Environmental Modelling & Software",
+      "doi": "10.1016/j.envsoft.2025.106624",
+      "url": "https://doi.org/10.1016/j.envsoft.2025.106624",
+      "isOpenAccess": true,
+      "openAccessUrl": "https://doi.org/10.1016/j.envsoft.2025.106624",
+      "type": "article",
+      "category": "article",
+      "authors": [
+        "Mohammad Traboulsi",
+        "Déborah Idier",
+        "Bruno Castelle",
+        "Arthur Robinet",
+        "Vincent Marieu",
+        "Elsa Durand",
+        "Robert Jak McCarroll"
+      ],
+      "citedByCount": 1,
+      "abstract": "This study presents a modular modeling framework for simulating medium- to long-term (decadal to centennial) coastal evolution, focusing on shoreface translation under the combined effects of sea-level rise (SLR) and waves. On these timescales, short-term storm-driven processes are treated as noise superimposed on longer-term trends. We couple the one-dimensional ShoreTrans model, which simulates SLR-driven profile adjustment, with the two-dimensional reduced-complexity model LX-Shore, which captures longshore sediment transport gradients. This coupling enables efficient simulation of three-dimensional morphological change across diverse sandy coastal settings, including environments with dunes, barriers, and hard structures. The framework is first applied to synthetic test cases to explore sensitivity to coupling strategies, then tested on a 5-km beach-dune system in southwest France fronted by a 1.2-km seawall. Results show reasonable agreement with observed shoreline evolution and demonstrate the value of the coupled approach in capturing morphodynamic feedbacks and trajectory shifts not reproduced when shoreline and shoreface processes are modeled independently.",
+      "abstractTeaser": "This study presents a modular modeling framework for simulating medium- to long-term (decadal to centennial) coastal evolution, focusing on..."
+    },
+    {
+      "id": "https://openalex.org/W4410871952",
+      "title": "LX-ST: INTEGRATED SHORELINE AND TOPO-BATHYMETRIC ANALYSIS MODEL",
+      "year": 2025,
+      "venue": "Coastal Engineering Proceedings",
+      "doi": "10.9753/icce.v38.currents.6",
+      "url": "https://doi.org/10.9753/icce.v38.currents.6",
+      "isOpenAccess": true,
+      "openAccessUrl": "https://icce-ojs-tamu.tdl.org/icce/article/download/14090/13362",
+      "type": "conference-paper",
+      "category": "conference",
+      "authors": [
+        "Mohammad Traboulsi",
+        "Déborah Idier",
+        "Bruno Castelle",
+        "Arthur Robinet",
+        "Vincent Marieu"
+      ],
+      "citedByCount": 0,
+      "abstract": "In the context of climate change and growing anthropogenic influence on coastal regions, the need for reliable models for long-term (decadal to centennial) shoreline evolution is paramount (Nicholls et al., 2014). Process-based 2D and 3D models incorporate a wide array of physical processes; however, their high computational cost (Zhang et al., 2012) and cascading errors due to their strongly nonlinear nature prevent them from being used to address the long-term morphological changes of wave-dominated beaches, including the effects of climate change. We present LX-ST, which is a coupling between the LX-Shore and ShoreTrans models, aimed at simulating medium- to long-term shoreline and nearshore 3D morphology under the effects of sea level rise, coastal structures and longshore processes.",
+      "abstractTeaser": "In the context of climate change and growing anthropogenic influence on coastal regions, the need for reliable models for long-term..."
+    },
+    {
+      "id": "https://openalex.org/W7152375875",
+      "title": "Modeling past and future evolution of sandy coasts",
+      "year": 2025,
+      "venue": "theses.fr (ABES)",
+      "doi": "10.70675/16f281dfz2f5az4977zb0d3zc9c484b0cc6c",
+      "url": "https://doi.org/10.70675/16f281dfz2f5az4977zb0d3zc9c484b0cc6c",
+      "isOpenAccess": true,
+      "openAccessUrl": "https://theses.fr/2025BORD0388/document",
+      "type": "dissertation",
+      "category": "article",
+      "authors": [
+        "Mohammad Traboulsi"
+      ],
+      "citedByCount": 0,
+      "abstract": "Modélisation de l’évolution passée et future des côtes sableuses Les côtes sableuses sont des environnements dynamiques qui réagissent en permanence à l’influence combinée des vagues, des marées et de l’élévation du niveau de la mer. Avec l’accélération de cette élévation et la persistance des déficits sédimentaires, ces systèmes deviennent de plus en plus vulnérables, en particulier là où l’occupation humaine limite leur ajustement naturel. Malgré les récents progrès en modélisation morphodynamique côtière, la prévision à long terme du trait de côte reste difficile. La plupart des modèles ne représentent qu’un couplage simplifié entre le transport sédimentaire longitudinal et la réponse du profil transversal, considérant encore ces composantes comme faiblement interactives, sans rétroaction explicite entre l’évolution en plan du trait de côte et les translations volumétriques du profil sous l’effet de l’élévation du niveau marin. Cette thèse s’attaque à cette limitation par le développement et l’application de LX-ST, un cadre de couplage à complexité réduite intégrant la dynamique en plan du modèle LX-Shore et la translation de profil simulée par le modèle ShoreTrans. LX-ST inclut plusieurs niveaux de couplage et, via ShoreTrans, peut représenter différents modes de translation du profil, distinguant notamment les réponses dunaires adaptatives et des réponses contraintes face à l’élévation du niveau de la mer. Ses capacités ont été testées sur des cas synthétiques et réels (Lacanau, côte aquitaine, France), montrant que LX-ST reproduit les principaux comportements des systèmes littoraux, notamment la variabilité longitudinale, les rétroactions induites et les réponses non linéaires à l’élévation du niveau marin. Les projections à l’horizon 2100, selon divers scénarios de trajectoires socio-économiques partagées, combinent deux grandes sources d’incertitude : l’élévation du niveau de la mer et le déficit sédimentaire à long terme. Des projections probabilistes du trait de côte ont été obtenues avec LX-Shore, tandis que LX-ST a permis d’affiner la représentation de l’évolution dunaire et des évolutions morphologiques à proximité du d’ouvrage. L’analyse de sensibilité a montré que le déficit sédimentaire domine l’incertitude durant les premières décennies, tandis que l’élévation du niveau marin devient la principale source d’incertitudes dans la seconde partie du siècle, selon le scénario considéré. Un résultat important est la mise en évidence de changement de trajectoire, c’est-à-dire des transitions dans le schéma spatial de l’évolution du trait de côte, résultant des rétroactions entre le transport longitudinal et la translation de l’avant-côte. Les résultats soulignent également la sensibilité des projections au mode de réponse du profil (adaptatif ou érosif), avec des implications majeures pour la persistance ou la disparition des systèmes dunaires. Ce travail contribue à améliorer la compréhension et la prévision de l’évolution à long terme des côtes sableuses dominées par les vagues face à l’élévation future du niveau de la mer.",
+      "abstractTeaser": "Modélisation de l’évolution passée et future des côtes sableuses Les côtes sableuses sont des environnements dynamiques qui réagissent en..."
+    },
+    {
+      "id": "https://openalex.org/W4414903967",
+      "title": "Simulating Shoreline and Nearshore Changes: The Lx-St Model",
+      "year": 2025,
+      "venue": "SSRN Electronic Journal",
+      "doi": "10.2139/ssrn.5167192",
+      "url": "https://doi.org/10.2139/ssrn.5167192",
+      "isOpenAccess": true,
+      "openAccessUrl": "https://hal.science/hal-05004345v1/document",
+      "type": "preprint",
+      "category": "preprint",
+      "authors": [
+        "Mohammad Traboulsi",
+        "Déborah Idier",
+        "Bruno Castelle",
+        "Arthur Robinet",
+        "Vincent Marieu",
+        "Elsa Durand",
+        "Jak Mccarol"
+      ],
+      "citedByCount": 1,
+      "abstract": null,
+      "abstractTeaser": null
+    },
+    {
+      "id": "https://openalex.org/W4318064295",
+      "title": "Impact of climate change on the hydrodynamic patterns of the Gironde estuary",
+      "year": 2022,
+      "venue": "Journées Nationales Génie Côtier – Génie Civil (JNGCGC)",
+      "doi": "10.5150/jngcgc.2022.020",
+      "url": "https://doi.org/10.5150/jngcgc.2022.020",
+      "isOpenAccess": true,
+      "openAccessUrl": "http://dx.doi.org/10.5150/jngcgc.2022.020",
+      "type": "conference-paper",
+      "category": "article",
+      "authors": [
+        "Mohammad Traboulsi",
+        "Vanessya Laborie",
+        "Nicolas Huybrechts"
+      ],
+      "citedByCount": 0,
+      "abstract": "Within the Interreg-Sudoe European project ECCLIPSE (2019ECCLIPSE ( -2022)), several numerical tools are developed to forecast the influence of climate change inside the Gironde estuary. The meteorological forcings come from 3 Global Climate Models (GCMs) combined with 2 emission scenarios (RCPs 4.5 and 8.5). Upstream of the Dordogne and Garonne rivers, the discharges time-dependent chronicles are predicted using both the meteo inputs (precipitations and temperatures), and a hydrological model based on GR4J software (PERRIN, 2007). Offshore, a Telemac 2D surge levels numerical model (LABORIE et al., 2015), supplied by meteorological forcings (winds and pressure fields) and contributions of the mean sea level rise (MSLR) provides the predicted surge levels' chronicles at the maritime boundary of the estuary. The impact due to the evolution of external forcings (rivers and sea) on the hydrodynamic pattern (salinity) are then analysed for short and middle-term horizons 2050 and 2070 using a Telemac 3D model",
+      "abstractTeaser": "Within the Interreg-Sudoe European project ECCLIPSE (2019ECCLIPSE ( -2022)), several numerical tools are developed to forecast the..."
+    }
+  ]
 }
