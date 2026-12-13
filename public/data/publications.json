@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T09:54:28.089Z",
+  "updated_at": "2026-12-13T15:32:17.752Z",
   "total_count": 7,
   "items": [
     {
@@ -64,7 +64,7 @@
         "Elsa Durand",
         "Robert Jak McCarroll"
       ],
-      "citedByCount": 1,
+      "citedByCount": 3,
       "abstract": "This study presents a modular modeling framework for simulating medium- to long-term (decadal to centennial) coastal evolution, focusing on shoreface translation under the combined effects of sea-level rise (SLR) and waves. On these timescales, short-term storm-driven processes are treated as noise superimposed on longer-term trends. We couple the one-dimensional ShoreTrans model, which simulates SLR-driven profile adjustment, with the two-dimensional reduced-complexity model LX-Shore, which captures longshore sediment transport gradients. This coupling enables efficient simulation of three-dimensional morphological change across diverse sandy coastal settings, including environments with dunes, barriers, and hard structures. The framework is first applied to synthetic test cases to explore sensitivity to coupling strategies, then tested on a 5-km beach-dune system in southwest France fronted by a 1.2-km seawall. Results show reasonable agreement with observed shoreline evolution and demonstrate the value of the coupled approach in capturing morphodynamic feedbacks and trajectory shifts not reproduced when shoreline and shoreface processes are modeled independently.",
       "abstractTeaser": "This study presents a modular modeling framework for simulating medium- to long-term (decadal to centennial) coastal evolution, focusing on..."
     },
@@ -98,7 +98,7 @@
       "doi": "10.70675/16f281dfz2f5az4977zb0d3zc9c484b0cc6c",
       "url": "https://doi.org/10.70675/16f281dfz2f5az4977zb0d3zc9c484b0cc6c",
       "isOpenAccess": true,
-      "openAccessUrl": "https://theses.fr/2025BORD0388/document",
+      "openAccessUrl": "https://theses.hal.science/tel-05720855v1/file/TRABOULSI_MOHAMMAD_2025.pdf",
       "type": "dissertation",
       "category": "article",
       "authors": [
